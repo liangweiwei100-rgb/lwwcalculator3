@@ -1,0 +1,6 @@
+{
+  "name": "calculator-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Calculator packaged as an Android app with Capacitor"
+}
